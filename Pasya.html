@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Profile | Irfan</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0a0f1f, #182b57);
+      color: #e0e0e0;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(90deg, #001f3f, #003366);
+      color: white;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.8;
+    }
+
+    /* NAVBAR */
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #0d1b2a;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: #9fc5ff;
+      text-decoration: none;
+      margin: 0 25px;
+      font-weight: bold;
+      font-size: 1.1rem;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #ffffff;
+    }
+
+    /* CONTENT */
+    .container {
+      max-width: 1000px;
+      margin: 50px auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      padding: 0 20px;
+      justify-content: center;
+    }
+
+    .profile {
+      flex: 1 1 300px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      transition: transform 0.3s ease;
+    }
+
+    .profile:hover {
+      transform: scale(1.02);
+    }
+
+    .profile img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+
+    .profile h2 {
+      color: #fff;
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    .profile p {
+      font-size: 1rem;
+      opacity: 0.9;
+    }
+
+    /* SOSIAL MEDIA */
+    .socials {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .socials a {
+      display: inline-block;
+    }
+
+    .socials img {
+      width: 50px;
+      height: 50px;
+      border-radius: 8px;
+      object-fit: cover;
+      transition: transform 0.2s ease;
+    }
+
+    .socials img:hover {
+      transform: scale(1.1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #001f3f;
+      color: #9fc5ff;
+      margin-top: 50px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>M. Irfan Pasya</h1>
+    <p>Informatics Student | Future Software Engineer</p>
+  </header>
+
+  <!-- 🎵 Tambahkan kode audio di sini -->
+  <div class="music-player" style="text-align:center; margin-top:20px;">
+    <audio controls autoplay loop>
+      <source src="barasuara.mp3" type="audio/mpeg">
+      Browser kamu tidak mendukung pemutar audio.
+    </audio>
+  </div>
+  <!-- 🎵 Sampai sini -->
+</header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home" class="container">
+    <div class="profile">
+      <img src="me.jpg" alt="Foto Profil">
+      <h2>Welcome to My Website</h2>
+      <p>Halo! Saya <b>Pasya</b>, mahasiswa Informatika yang tertarik pada pengembangan web, teknologi, dan desain interaktif. Saya suka belajar hal baru dan menciptakan karya digital yang menarik dan bermanfaat.</p>
+    </div>
+  </section>
+
+  <section id="about" class="container">
+    <div class="profile">
+      <h2>Tentang Saya</h2>
+      <p>Saya adalah mahasiswa <b>Universitas Teknokrat Indonesia</b>.  
+        Latar belakang saya berasal dari <b>Kalianda,Lampung Selatan</b>.  
+        Saya tertarik untuk mempelajari dan membuat proyek berbasis web di dunia teknologi, desain, serta pemrograman modern.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="container">
+    <div class="profile">
+      <h2>Hubungi Saya</h2>
+      <p>Terhubung dengan saya di media sosial:</p>
+      <div class="socials">
+        <!-- Ganti link href dengan akun kamu -->
+        <a href="https://www.instagram.com/fanpsya_?igsh=MTRvcmMweWh5N3U2aQ%3D%3D&utm_source=qru" target="_blank">
+          <img src="ig1.jpg" alt="Instagram">
+        </a>
+        <a href="https://www.tiktok.com/@pasyacaja?_t=ZS-90ckTqhwbem&_r=1" target="_blank">
+          <img src="tt2.jpg" alt="TikTok">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 M. Irfan Pasya</p>
+  </footer>
+</body>
+</html>
